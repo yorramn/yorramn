@@ -1,4 +1,4 @@
-![Banner de Gabriel Yorramn, com identidade visual em roxo e verde](assets/profile-banner.svg)
+![Banner yorramn.dev — Código que vira solução](assets/profile-banner.jpg)
 
 <div align="center">
 
